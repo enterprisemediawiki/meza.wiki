@@ -1,6 +1,1 @@
-This wiki is for documentation not necessarily meant for "end users". We will provide that in the ReadMe and Manual.
-
-* [[Functional Specification]]
-* [[Technical Specification]]
-* [[Roadmap]]
-
+This wiki is for documentation not necessarily meant for "end users". We will provide that in the ReadMe and Manual. This is address a few items from [#89](https://github.com/enterprisemediawiki/Meza1/issues/89).
