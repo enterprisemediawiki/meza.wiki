@@ -5,10 +5,9 @@ Read the [README](https://github.com/enterprisemediawiki/Meza1/blob/master/READM
 This document will evolve.
 
 # Scenarios
-See the [[Functional Specification]].
+See the [[Specification (Functional)]].
 
 # Non Goals
-See the [[Functional Specification]].
+See the [[Specification (Functional)]].
 
 # Technical Details
-
