@@ -8,11 +8,12 @@ From [an article](http://www.joelonsoftware.com/articles/fog0000000043.html) @ja
  * Not yet
 - [X] Do you have a bug database?
 - [X] Do you fix bugs before writing new code?
- * I think as long as we follow our [Roadmap](https://github.com/enterprisemediawiki/Meza1/wiki/Roadmap) and work toward milestones, we can check this as "yes"
+ * I think as long as we follow our [[Roadmap]] and work toward milestones, we can check this as "yes"
 - [ ] Do you have an up-to-date schedule?
- * We should create one ... on the GH wiki?
+ * [[Schedule]]
 - [x] Do you have a spec?
- * On [our wiki](https://github.com/enterprisemediawiki/Meza1/wiki)
+ * [[Specification (Functional)]]
+ * [[Specification (Technical)]]
 - [X] Do programmers have quiet working conditions?
 - [ ] Do you use the best tools money can buy?
  * No, but we never will. We are a guerrilla project with no budget (yet).
