@@ -19,6 +19,7 @@ From [an article](http://www.joelonsoftware.com/articles/fog0000000043.html) @ja
  * No, but we never will. We are a guerrilla project with no budget (yet).
 - [X] Do you have testers?
  * We have a couple, but we need a few more
+ * Regarding testing, [you are not done yet](http://www.thebraidytester.com/downloads/YouAreNotDoneYet.pdf)
 - [ ] Do new candidates write code during their interview?
  * When we get a budget to hire someone, we will
 - [X] Do you do hallway usability testing?
