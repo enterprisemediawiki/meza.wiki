@@ -14,3 +14,6 @@ This document will evolve.
 * We are not adding every cool extension we can find at this point. We will evaluate and test new extensions once we have a stable platform.
 * This it not meant to be used by anyone other than James and Daren at the moment. In the future, we hope to make it available for others to set up their own wikis on their own servers.
 
+
+
+return to [[Home]]
