@@ -23,3 +23,6 @@ From [an article](http://www.joelonsoftware.com/articles/fog0000000043.html) @ja
 - [ ] Do new candidates write code during their interview?
  * When we get a budget to hire someone, we will
 - [X] Do you do hallway usability testing?
+
+
+return to [[Home]]
