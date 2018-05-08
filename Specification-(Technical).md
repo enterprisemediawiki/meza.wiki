@@ -18,3 +18,7 @@ For now, I will omit the details of setting up a VM. This includes initial confi
 
 ## The Setup Script
 Since our goal is to have a single command to set up a wiki, we will have one script that runs through a set of smaller scripts, each completing portions of the required software configuration. This script is currently called install.sh.
+
+
+
+return to [[Home]]
